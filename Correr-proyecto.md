@@ -1,4 +1,3 @@
-# Correr proyecto
 ## Prerequisitos
 Verificar que tengamos instalados:
 * [Java](https://www.java.com/es/download/) 
